@@ -59,13 +59,13 @@ const Footer = () => {
         {/* Columna derecha: Call to action */}
         <div className='space-y-4'>
           <h4 className='text-lg font-semibold leading-snug'>
-            Aromatiza tu espacio ahora con Aromatic
+            Si tenes una empresa, negocio o local, pedi tu muestra gratis.
           </h4>
           <div className='flex flex-col sm:flex-row gap-3'>
             <button
               onClick={() =>
                 handleWhatsAppRedirect({
-                  message: 'Hola estoy interesado, que tengan buen dia.',
+                  message: 'Hola! Me gustaria saber mas sobre los servicios de Aromatic y pedir una muestra gratis para mi negocio',
                 })
               }
               href='#contacto'
