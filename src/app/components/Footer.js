@@ -46,10 +46,10 @@ const Footer = () => {
               <span className='font-medium'>Instagram</span>
               <span>@Aromatic.argentina</span>
             </div>
-            <div className='flex justify-between w-full'>
+            {/* <div className='flex justify-between w-full'>
               <span className='font-medium'>TikTok</span>
               <span>@Aromatic.argentina</span>
-            </div>
+            </div> */}
           </div>
         </div>
 
@@ -70,7 +70,7 @@ const Footer = () => {
               }
               href='#contacto'
               className='bg-[#3c0a4d] text-white text-sm px-4 py-2 rounded-md text-center cursor-pointer'>
-              Contactá tu prueba tu gratis
+              Contactá tu prueba gratis
             </button>
             {/* <a
               href="#contacto"
