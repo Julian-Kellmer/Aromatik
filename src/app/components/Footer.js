@@ -70,7 +70,7 @@ const Footer = () => {
               }
               href='#contacto'
               className='bg-[#3c0a4d] text-white text-sm px-4 py-2 rounded-md text-center cursor-pointer'>
-              Contactá tu prueba gratis
+              Pedi tu prueba gratis
             </button>
             {/* <a
               href="#contacto"
